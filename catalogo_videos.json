@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "HM001",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "sucesiones_numericas",
+    "titulo": "Sucesiones numéricas",
+    "youtube": "https://youtu.be/3SakhqyPXJg",
+    "disponible": true
+  },
+  {
+    "id": "HM002",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "sucesiones_avanzadas",
+    "titulo": "Sucesiones numéricas avanzadas",
+    "youtube": "https://youtu.be/dlGb6zJ9mIA",
+    "disponible": true
+  },
+  {
+    "id": "HM003",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "sucesiones_con_fracciones_y_decimales",
+    "titulo": "Sucesiones con fracciones y decimales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HM004",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "series_de_figuras_geometricas",
+    "titulo": "Series de figuras geométricas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HM005",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "patrones_de_rotacion_y_transformacion",
+    "titulo": "Patrones de rotación y transformación",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HM006",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "desarrollo_de_cubos_y_prismas",
+    "titulo": "Desarrollo de cubos y prismas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HM007",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "imaginacion_y_visualizacion_espacial",
+    "titulo": "Imaginación y visualización espacial",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HM008",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "problemas_de_edades_y_cantidades",
+    "titulo": "Problemas de edades y cantidades",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HM009",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "tiempo_distancia_y_velocidad",
+    "titulo": "Tiempo, distancia y velocidad",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HM010",
+    "nivel": "media_superior",
+    "materia": "habilidad_matematica",
+    "tema": "razonamiento_matematico_avanzado",
+    "titulo": "Razonamiento matemático avanzado",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS001",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "medicion_y_sistema_internacional_de_unidades",
+    "titulo": "Medición y Sistema Internacional de Unidades",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS002",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "magnitudes_escalares_vectoriales_y_graficas",
+    "titulo": "Magnitudes escalares, vectoriales y gráficas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS003",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "materia_masa_peso_volumen_y_densidad",
+    "titulo": "Materia, masa, peso, volumen y densidad",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS004",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "estados_de_la_materia_y_cambios_de_fase",
+    "titulo": "Estados de la materia y cambios de fase",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS005",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "cinematica_y_movimiento_rectilineo_uniforme",
+    "titulo": "Cinemática y movimiento rectilíneo uniforme",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS006",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "movimiento_uniformemente_acelerado_y_graficas",
+    "titulo": "Movimiento uniformemente acelerado y gráficas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS007",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "fuerzas_friccion_y_leyes_de_newton",
+    "titulo": "Fuerzas, fricción y leyes de Newton",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS008",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "trabajo_mecanico_y_maquinas_simples",
+    "titulo": "Trabajo mecánico y máquinas simples",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS009",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "potencia_energia_y_conservacion_de_la_energia",
+    "titulo": "Potencia, energía y conservación de la energía",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS010",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "calor_temperatura_y_escalas_termicas",
+    "titulo": "Calor, temperatura y escalas térmicas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS011",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "dilatacion_calor_especifico_y_cambios_de_fase",
+    "titulo": "Dilatación, calor específico y cambios de fase",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS012",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "fluidos_presion_pascal_y_arquimedes",
+    "titulo": "Fluidos, presión, Pascal y Arquímedes",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS013",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "cargas_electricas_y_electrizacion",
+    "titulo": "Cargas eléctricas y electrización",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS014",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "ley_de_coulomb",
+    "titulo": "Ley de Coulomb",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS015",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "corriente_electrica_y_ley_de_ohm",
+    "titulo": "Corriente eléctrica y ley de Ohm",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS016",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "circuitos_electricos_y_electromagnetismo",
+    "titulo": "Circuitos eléctricos y electromagnetismo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS017",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "ondas_y_sonido",
+    "titulo": "Ondas y sonido",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FIS018",
+    "nivel": "media_superior",
+    "materia": "fisica",
+    "tema": "luz_y_espectro_electromagnetico",
+    "titulo": "Luz y espectro electromagnético",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI001",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "introduccion_a_la_quimica_materia_y_energia",
+    "titulo": "Introducción a la química, materia y energía",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI002",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "estados_de_la_materia_y_cambios_de_estado",
+    "titulo": "Estados de la materia y cambios de estado",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI003",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "elementos_compuestos_mezclas_y_separacion",
+    "titulo": "Elementos, compuestos, mezclas y separación",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI004",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "modelos_atomicos_y_particulas_subatomicas",
+    "titulo": "Modelos atómicos y partículas subatómicas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI005",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "numero_atomico_masa_atomica_y_valencia",
+    "titulo": "Número atómico, masa atómica y valencia",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI006",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "tabla_periodica_metales_y_no_metales",
+    "titulo": "Tabla periódica, metales y no metales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI007",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "simbolos_quimicos_elementos_1_al_20",
+    "titulo": "Símbolos químicos: elementos 1 al 20",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI008",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "simbolos_quimicos_elementos_21_al_40",
+    "titulo": "Símbolos químicos: elementos 21 al 40",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI009",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "formulas_quimicas_oxidos_acidos_bases_y_sales",
+    "titulo": "Fórmulas químicas: óxidos, ácidos, bases y sales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI010",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "mol_y_calculo_de_masa_molar",
+    "titulo": "Mol y cálculo de masa molar",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI011",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "enlaces_ionicos_y_covalentes",
+    "titulo": "Enlaces iónicos y covalentes",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI012",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "reacciones_quimicas_sintesis_y_descomposicion",
+    "titulo": "Reacciones químicas: síntesis y descomposición",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI013",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "balanceo_de_ecuaciones_y_velocidad_de_reaccion",
+    "titulo": "Balanceo de ecuaciones y velocidad de reacción",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI014",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "disoluciones_solubilidad_y_concentracion_molar",
+    "titulo": "Disoluciones, solubilidad y concentración molar",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI015",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "a_x0081_cidos_bases_ph_y_neutralizacion",
+    "titulo": "Ã_x0081_cidos, bases, pH y neutralización",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI016",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "oxigeno_combustion_y_oxido_reduccion",
+    "titulo": "Oxígeno, combustión y óxido-reducción",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI017",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "quimica_del_carbono_hidrocarburos",
+    "titulo": "Química del carbono: hidrocarburos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI018",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "grupos_funcionales_organicos",
+    "titulo": "Grupos funcionales orgánicos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "QUI019",
+    "nivel": "media_superior",
+    "materia": "quimica",
+    "tema": "biomoleculas_carbohidratos_lipidos_y_proteinas",
+    "titulo": "Biomoléculas: carbohidratos, lípidos y proteínas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT001",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "numeros_naturales_y_operaciones_fundamentales",
+    "titulo": "Números naturales y operaciones fundamentales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT002",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "minimo_comun_multiplo_y_maximo_comun_divisor",
+    "titulo": "Mínimo común múltiplo y máximo común divisor",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT003",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "numeros_enteros_y_ley_de_los_signos",
+    "titulo": "Números enteros y ley de los signos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT004",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "fracciones_equivalencia_orden_suma_y_resta",
+    "titulo": "Fracciones: equivalencia, orden, suma y resta",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT005",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "multiplicacion_y_division_de_fracciones",
+    "titulo": "Multiplicación y división de fracciones",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT006",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "numeros_decimales_y_sus_operaciones",
+    "titulo": "Números decimales y sus operaciones",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT007",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "potencias_de_10_y_notacion_cientifica",
+    "titulo": "Potencias de 10 y notación científica",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT008",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "proporcionalidad_directa_y_regla_de_tres",
+    "titulo": "Proporcionalidad directa y regla de tres",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT009",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "porcentajes_y_aplicaciones",
+    "titulo": "Porcentajes y aplicaciones",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT010",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "monomios_polinomios_y_valor_numerico",
+    "titulo": "Monomios, polinomios y valor numérico",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT011",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "multiplicacion_algebraica_y_productos_notables",
+    "titulo": "Multiplicación algebraica y productos notables",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT012",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "factorizacion",
+    "titulo": "Factorización",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT013",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "ecuaciones_de_primer_grado",
+    "titulo": "Ecuaciones de primer grado",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT014",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "sistemas_de_ecuaciones_con_2_incognitas",
+    "titulo": "Sistemas de ecuaciones con 2 incógnitas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT015",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "ecuaciones_de_segundo_grado",
+    "titulo": "Ecuaciones de segundo grado",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT016",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "plano_cartesiano_regiones_y_funciones_lineales",
+    "titulo": "Plano cartesiano, regiones y funciones lineales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT017",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "a_x0081_ngulos_rectas_paralelas_y_triangulos",
+    "titulo": "Ã_x0081_ngulos, rectas paralelas y triángulos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT018",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "teorema_de_pitagoras_semejanza_y_escalas",
+    "titulo": "Teorema de Pitágoras, semejanza y escalas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT019",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "poligonos_perimetros_y_areas",
+    "titulo": "Polígonos, perímetros y áreas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT020",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "circunferencia_y_circulo",
+    "titulo": "Circunferencia y círculo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT021",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "solidos_geometricos_y_volumenes",
+    "titulo": "Sólidos geométricos y volúmenes",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT022",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "razones_trigonometricas",
+    "titulo": "Razones trigonométricas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT023",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "tablas_graficas_media_mediana_y_moda",
+    "titulo": "Tablas, gráficas, media, mediana y moda",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "MAT024",
+    "nivel": "media_superior",
+    "materia": "matematicas",
+    "tema": "probabilidad",
+    "titulo": "Probabilidad",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV001",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "funciones_del_lenguaje",
+    "titulo": "Funciones del lenguaje",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV002",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "sinonimos_y_significado_contextual",
+    "titulo": "Sinónimos y significado contextual",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV003",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "antonimos_y_relaciones_de_oposicion",
+    "titulo": "Antónimos y relaciones de oposición",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV004",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "homonimos_y_homofonos",
+    "titulo": "Homónimos y homófonos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV005",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "analogias_relaciones_semanticas",
+    "titulo": "Analogías: relaciones semánticas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV006",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "analogias_funcion_parte_y_causa",
+    "titulo": "Analogías: función, parte y causa",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV007",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "comprension_lectora_literal",
+    "titulo": "Comprensión lectora literal",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV008",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "ideas_principales_y_secundarias",
+    "titulo": "Ideas principales y secundarias",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV009",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "estructura_y_organizacion_del_texto",
+    "titulo": "Estructura y organización del texto",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV010",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "patrones_textuales_y_conectores",
+    "titulo": "Patrones textuales y conectores",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV011",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "comprension_inferencial",
+    "titulo": "Comprensión inferencial",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HV012",
+    "nivel": "media_superior",
+    "materia": "habilidad_verbal",
+    "tema": "comprension_critica_y_estrategias_de_lectura",
+    "titulo": "Comprensión crítica y estrategias de lectura",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO001",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "la_biologia_y_las_caracteristicas_de_los_seres_vivos",
+    "titulo": "La biología y las características de los seres vivos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO002",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "conocimiento_cientifico_y_metodo_cientifico",
+    "titulo": "Conocimiento científico y método científico",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO003",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "evolucion_lamarck_y_darwin",
+    "titulo": "Evolución: Lamarck y Darwin",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO004",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "seleccion_natural_adaptacion_y_especiacion",
+    "titulo": "Selección natural, adaptación y especiación",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO005",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "origen_de_la_vida",
+    "titulo": "Origen de la vida",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO006",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "clasificacion_de_los_seres_vivos_y_cinco_reinos",
+    "titulo": "Clasificación de los seres vivos y cinco reinos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO007",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "biodiversidad_y_conservacion",
+    "titulo": "Biodiversidad y conservación",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO008",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "ecologia_ecosistemas_y_factores_ambientales",
+    "titulo": "Ecología, ecosistemas y factores ambientales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO009",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "ciclos_del_agua_carbono_y_nitrogeno",
+    "titulo": "Ciclos del agua, carbono y nitrógeno",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO010",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "cadenas_alimentarias_y_transferencia_de_energia",
+    "titulo": "Cadenas alimentarias y transferencia de energía",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO011",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "genetica_y_leyes_de_mendel",
+    "titulo": "Genética y leyes de Mendel",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO012",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "adn_cromosomas_genotipo_y_fenotipo",
+    "titulo": "ADN, cromosomas, genotipo y fenotipo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO013",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "herencia_ligada_al_sexo_alteraciones_y_biotecnologia",
+    "titulo": "Herencia ligada al sexo, alteraciones y biotecnología",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO014",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "bioelementos_y_biomoleculas",
+    "titulo": "Bioelementos y biomoléculas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO015",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "la_celula_y_sus_organelos",
+    "titulo": "La célula y sus organelos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO016",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "celulas_procariotas_eucariotas_mitosis_y_meiosis",
+    "titulo": "Células procariotas, eucariotas, mitosis y meiosis",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO017",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "fotosintesis_respiracion_y_nutricion",
+    "titulo": "Fotosíntesis, respiración y nutrición",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO018",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "circulacion_crecimiento_y_coordinacion",
+    "titulo": "Circulación, crecimiento y coordinación",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO019",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "reproduccion_sexual_y_asexual",
+    "titulo": "Reproducción sexual y asexual",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO020",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "reproduccion_humana_y_desarrollo_embrionario",
+    "titulo": "Reproducción humana y desarrollo embrionario",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO021",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "planificacion_familiar_anticoncepcion_e_its",
+    "titulo": "Planificación familiar, anticoncepción e ITS",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "BIO022",
+    "nivel": "media_superior",
+    "materia": "biologia",
+    "tema": "alimentacion_enfermedades_y_prevencion_de_adicciones",
+    "titulo": "Alimentación, enfermedades y prevención de adicciones",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO001",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "el_sistema_solar_y_su_origen",
+    "titulo": "El sistema solar y su origen",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO002",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "el_sol_la_luna_y_su_influencia",
+    "titulo": "El Sol, la Luna y su influencia",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO003",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "rotacion_y_traslacion_de_la_tierra",
+    "titulo": "Rotación y traslación de la Tierra",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO004",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "estructura_interna_de_la_tierra",
+    "titulo": "Estructura interna de la Tierra",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO005",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "placas_tectonicas_volcanes_y_sismos",
+    "titulo": "Placas tectónicas, volcanes y sismos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO006",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "eras_geologicas",
+    "titulo": "Eras geológicas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO007",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "coordenadas_geograficas",
+    "titulo": "Coordenadas geográficas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO008",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "husos_horarios",
+    "titulo": "Husos horarios",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO009",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "cartografia_escalas_y_proyecciones",
+    "titulo": "Cartografía, escalas y proyecciones",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO010",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "aguas_oceanicas",
+    "titulo": "Aguas oceánicas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO011",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "aguas_continentales",
+    "titulo": "Aguas continentales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO012",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "atmosfera_tiempo_y_clima",
+    "titulo": "Atmósfera, tiempo y clima",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO013",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "geografia_de_america",
+    "titulo": "Geografía de América",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO014",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "geografia_de_europa",
+    "titulo": "Geografía de Europa",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO015",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "geografia_de_asia",
+    "titulo": "Geografía de Asia",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO016",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "geografia_de_a_x0081_frica",
+    "titulo": "Geografía de Ã_x0081_frica",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO017",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "geografia_de_oceania",
+    "titulo": "Geografía de Oceanía",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO018",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "localizacion_fronteras_y_horarios_de_mexico",
+    "titulo": "Localización, fronteras y horarios de México",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO019",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "division_politica_de_mexico",
+    "titulo": "División política de México",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO020",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "relieve_y_regiones_fisiograficas_de_mexico",
+    "titulo": "Relieve y regiones fisiográficas de México",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO021",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "rios_lagos_mares_peninsulas_e_islas_de_mexico",
+    "titulo": "Ríos, lagos, mares, penínsulas e islas de México",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO022",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "climas_regiones_naturales_y_biodiversidad_de_mexico",
+    "titulo": "Climas, regiones naturales y biodiversidad de México",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO023",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "riesgos_naturales_e_impacto_ambiental",
+    "titulo": "Riesgos naturales e impacto ambiental",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO024",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "poblacion_migracion_diversidad_cultural_y_escolaridad",
+    "titulo": "Población, migración, diversidad cultural y escolaridad",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO025",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "agricultura_ganaderia_silvicultura_y_pesca",
+    "titulo": "Agricultura, ganadería, silvicultura y pesca",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "GEO026",
+    "nivel": "media_superior",
+    "materia": "geografia",
+    "tema": "mineria_industria_energia_comercio_y_servicios",
+    "titulo": "Minería, industria, energía, comercio y servicios",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS001",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "la_historia_y_sus_fuentes",
+    "titulo": "La historia y sus fuentes",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS002",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "civilizaciones_agricolas",
+    "titulo": "Civilizaciones agrícolas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS003",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "civilizaciones_del_mediterraneo",
+    "titulo": "Civilizaciones del Mediterráneo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS004",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "cultura_islamica",
+    "titulo": "Cultura islámica",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS005",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "edad_media_en_europa_y_oriente",
+    "titulo": "Edad Media en Europa y Oriente",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS006",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "renacimiento_y_exploraciones_geograficas",
+    "titulo": "Renacimiento y exploraciones geográficas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS007",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "reforma_y_contrarreforma",
+    "titulo": "Reforma y Contrarreforma",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS008",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "absolutismo_europeo",
+    "titulo": "Absolutismo europeo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS009",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "ilustracion",
+    "titulo": "Ilustración",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS010",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "revolucion_industrial",
+    "titulo": "Revolución Industrial",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS011",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "liberalismo_e_independencia_de_las_13_colonias",
+    "titulo": "Liberalismo e independencia de las 13 colonias",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS012",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "revolucion_francesa",
+    "titulo": "Revolución francesa",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS013",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "independencias_de_iberoamerica",
+    "titulo": "Independencias de Iberoamérica",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS014",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "imperialismo",
+    "titulo": "Imperialismo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS015",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "primera_guerra_mundial",
+    "titulo": "Primera Guerra Mundial",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS016",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "revolucion_rusa",
+    "titulo": "Revolución rusa",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS017",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "segunda_guerra_mundial",
+    "titulo": "Segunda Guerra Mundial",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS018",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "guerra_fria_y_organismos_internacionales",
+    "titulo": "Guerra Fría y organismos internacionales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS019",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "transformaciones_de_la_segunda_mitad_del_siglo_xx",
+    "titulo": "Transformaciones de la segunda mitad del siglo XX",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS020",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "mexico_prehispanico_y_culturas_mesoamericanas",
+    "titulo": "México prehispánico y culturas mesoamericanas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS021",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "conquista_y_colonia",
+    "titulo": "Conquista y Colonia",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS022",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "guerra_de_independencia",
+    "titulo": "Guerra de Independencia",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS023",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "mexico_independiente_federalismo_y_centralismo",
+    "titulo": "México independiente: federalismo y centralismo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS024",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "separacion_de_texas_y_guerra_con_estados_unidos",
+    "titulo": "Separación de Texas y guerra con Estados Unidos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS025",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "reforma_liberal",
+    "titulo": "Reforma liberal",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS026",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "intervencion_francesa_y_restauracion_de_la_republica",
+    "titulo": "Intervención francesa y restauración de la República",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS027",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "porfiriato",
+    "titulo": "Porfiriato",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS028",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "revolucion_mexicana",
+    "titulo": "Revolución mexicana",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS029",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "constitucion_de_1917_y_mexico_de_obregon_a_cardenas",
+    "titulo": "Constitución de 1917 y México de Obregón a Cárdenas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "HIS030",
+    "nivel": "media_superior",
+    "materia": "historia",
+    "tema": "mexico_contemporaneo_desde_1940",
+    "titulo": "México contemporáneo desde 1940",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP001",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "lengua_comunicacion_e_interlocutores",
+    "titulo": "Lengua, comunicación e interlocutores",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP002",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "intencion_comunicativa_y_funciones_del_lenguaje",
+    "titulo": "Intención comunicativa y funciones del lenguaje",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP003",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "estructura_y_organizacion_del_texto",
+    "titulo": "Estructura y organización del texto",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP004",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "narracion_descripcion_y_dialogo",
+    "titulo": "Narración, descripción y diálogo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP005",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "variedades_linga1_4isticas_regionales_y_generacionales",
+    "titulo": "Variedades lingÃ¼ísticas regionales y generacionales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP006",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "sujeto_expreso_tacito_y_predicado",
+    "titulo": "Sujeto expreso, tácito y predicado",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP007",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "oracion_simple_compuesta_y_tipos_de_predicado",
+    "titulo": "Oración simple, compuesta y tipos de predicado",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP008",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "objeto_directo_indirecto_y_complementos_circunstanciales",
+    "titulo": "Objeto directo, indirecto y complementos circunstanciales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP009",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "el_verbo_y_sus_accidentes_gramaticales",
+    "titulo": "El verbo y sus accidentes gramaticales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP010",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "correlacion_y_concordancia_verbal",
+    "titulo": "Correlación y concordancia verbal",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP011",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "sustantivos_articulos_y_adjetivos",
+    "titulo": "Sustantivos, artículos y adjetivos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP012",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "verbos_adverbios_y_pronombres",
+    "titulo": "Verbos, adverbios y pronombres",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP013",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "signos_de_puntuacion",
+    "titulo": "Signos de puntuación",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP014",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "preposiciones_conjunciones_y_nexos_adverbiales",
+    "titulo": "Preposiciones, conjunciones y nexos adverbiales",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP015",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "uso_de_las_mayusculas",
+    "titulo": "Uso de las mayúsculas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP016",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "acentuacion_y_tilde_diacritica",
+    "titulo": "Acentuación y tilde diacrítica",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP017",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "reglas_ortograficas_c_s_x_y_z",
+    "titulo": "Reglas ortográficas: C, S, X y Z",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP018",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "reglas_ortograficas_ll_y_y",
+    "titulo": "Reglas ortográficas: LL y Y",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP019",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "reglas_ortograficas_b_y_v",
+    "titulo": "Reglas ortográficas: B y V",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "ESP020",
+    "nivel": "media_superior",
+    "materia": "espanol",
+    "tema": "reglas_ortograficas_g_j_y_h",
+    "titulo": "Reglas ortográficas: G, J y H",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE001",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "pensamiento_etico_valores_y_principios",
+    "titulo": "Pensamiento ético, valores y principios",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE002",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "naturaleza_humana_sociedad_y_medio_ambiente",
+    "titulo": "Naturaleza humana, sociedad y medio ambiente",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE003",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "adolescencia_identidad_y_autoestima",
+    "titulo": "Adolescencia, identidad y autoestima",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE004",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "igualdad_amistad_y_relaciones_afectivas",
+    "titulo": "Igualdad, amistad y relaciones afectivas",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE005",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "sexualidad_responsable_y_prevencion_de_its",
+    "titulo": "Sexualidad responsable y prevención de ITS",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE006",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "prevencion_de_adicciones_e_instituciones_de_apoyo",
+    "titulo": "Prevención de adicciones e instituciones de apoyo",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE007",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "manejo_y_solucion_pacifica_de_conflictos",
+    "titulo": "Manejo y solución pacífica de conflictos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE008",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "tipos_de_violencia_y_su_prevencion",
+    "titulo": "Tipos de violencia y su prevención",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE009",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "familia_derechos_responsabilidades_y_proteccion",
+    "titulo": "Familia, derechos, responsabilidades y protección",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE010",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "democracia_y_participacion_ciudadana",
+    "titulo": "Democracia y participación ciudadana",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE011",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "valores_de_la_convivencia_democratica",
+    "titulo": "Valores de la convivencia democrática",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE012",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "declaracion_universal_de_los_derechos_humanos",
+    "titulo": "Declaración Universal de los Derechos Humanos",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE013",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "constitucion_y_organizacion_del_estado_mexicano",
+    "titulo": "Constitución y organización del Estado mexicano",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE014",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "division_de_poderes_y_niveles_de_gobierno",
+    "titulo": "División de poderes y niveles de gobierno",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE015",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "nacion_soberania_identidad_y_diversidad_cultural",
+    "titulo": "Nación, soberanía, identidad y diversidad cultural",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE016",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "derechos_sociales_educacion_y_mecanismos_de_proteccion",
+    "titulo": "Derechos sociales, educación y mecanismos de protección",
+    "youtube": "",
+    "disponible": false
+  },
+  {
+    "id": "FCE017",
+    "nivel": "media_superior",
+    "materia": "formacion_civica_y_etica",
+    "tema": "derechos_laborales_y_proteccion_de_adolescentes_trabajadores",
+    "titulo": "Derechos laborales y protección de adolescentes trabajadores",
+    "youtube": "",
+    "disponible": false
+  }
+]
