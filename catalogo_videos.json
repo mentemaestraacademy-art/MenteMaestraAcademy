@@ -5,7 +5,7 @@
     "materia": "habilidad_matematica",
     "tema": "sucesiones_numericas",
     "titulo": "Sucesiones numéricas",
-    "youtube": "https://youtu.be/3SakhqyPXJg",
+    "youtube": "https://youtu.be/wuCeOvkYpAk",
     "disponible": true
   },
   {
@@ -14,7 +14,7 @@
     "materia": "habilidad_matematica",
     "tema": "sucesiones_avanzadas",
     "titulo": "Sucesiones numéricas avanzadas",
-    "youtube": "https://youtu.be/dlGb6zJ9mIA",
+    "youtube": "https://youtu.be/s-Q0hhwhMFU",
     "disponible": true
   },
   {
@@ -23,8 +23,8 @@
     "materia": "habilidad_matematica",
     "tema": "sucesiones_con_fracciones_y_decimales",
     "titulo": "Sucesiones con fracciones y decimales",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/p-uPaeF6ufI",
+    "disponible": true
   },
   {
     "id": "HM004",
@@ -32,8 +32,8 @@
     "materia": "habilidad_matematica",
     "tema": "series_de_figuras_geometricas",
     "titulo": "Series de figuras geométricas",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/EkhdrRbzX9k",
+    "disponible": true
   },
   {
     "id": "HM005",
@@ -41,8 +41,8 @@
     "materia": "habilidad_matematica",
     "tema": "patrones_de_rotacion_y_transformacion",
     "titulo": "Patrones de rotación y transformación",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/ZYmq5nqjBME",
+    "disponible": true
   },
   {
     "id": "HM006",
