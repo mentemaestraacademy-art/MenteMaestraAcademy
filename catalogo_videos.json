@@ -50,8 +50,8 @@
     "materia": "habilidad_matematica",
     "tema": "desarrollo_de_cubos_y_prismas",
     "titulo": "Desarrollo de cubos y prismas",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/yfyqwlGrsFo",
+    "disponible": true
   },
   {
     "id": "HM007",
@@ -59,8 +59,8 @@
     "materia": "habilidad_matematica",
     "tema": "imaginacion_y_visualizacion_espacial",
     "titulo": "Imaginación y visualización espacial",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/KVxAlSxnNjU",
+    "disponible": true
   },
   {
     "id": "HM008",
@@ -68,8 +68,8 @@
     "materia": "habilidad_matematica",
     "tema": "problemas_de_edades_y_cantidades",
     "titulo": "Problemas de edades y cantidades",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/PwMBTsNm89Y",
+    "disponible": true
   },
   {
     "id": "HM009",
@@ -77,8 +77,8 @@
     "materia": "habilidad_matematica",
     "tema": "tiempo_distancia_y_velocidad",
     "titulo": "Tiempo, distancia y velocidad",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/_RsKK8Bqe0c",
+    "disponible": true
   },
   {
     "id": "HM010",
@@ -86,8 +86,8 @@
     "materia": "habilidad_matematica",
     "tema": "razonamiento_matematico_avanzado",
     "titulo": "Razonamiento matemático avanzado",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/vc6uKJEP6so",
+    "disponible": true
   },
   {
     "id": "FIS001",
@@ -95,8 +95,8 @@
     "materia": "fisica",
     "tema": "medicion_y_sistema_internacional_de_unidades",
     "titulo": "Medición y Sistema Internacional de Unidades",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/nitgksVg2E4",
+    "disponible": true
   },
   {
     "id": "FIS002",
@@ -104,8 +104,8 @@
     "materia": "fisica",
     "tema": "magnitudes_escalares_vectoriales_y_graficas",
     "titulo": "Magnitudes escalares, vectoriales y gráficas",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/j2PduxfOEls",
+    "disponible": true
   },
   {
     "id": "FIS003",
@@ -113,8 +113,8 @@
     "materia": "fisica",
     "tema": "materia_masa_peso_volumen_y_densidad",
     "titulo": "Materia, masa, peso, volumen y densidad",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/xARo151iInM",
+    "disponible": true
   },
   {
     "id": "FIS004",
@@ -122,8 +122,8 @@
     "materia": "fisica",
     "tema": "estados_de_la_materia_y_cambios_de_fase",
     "titulo": "Estados de la materia y cambios de fase",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/tp8dAJ2vguo",
+    "disponible": true
   },
   {
     "id": "FIS005",
@@ -131,8 +131,8 @@
     "materia": "fisica",
     "tema": "cinematica_y_movimiento_rectilineo_uniforme",
     "titulo": "Cinemática y movimiento rectilíneo uniforme",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/6lefqn8gBT8",
+    "disponible": true
   },
   {
     "id": "FIS006",
@@ -140,8 +140,8 @@
     "materia": "fisica",
     "tema": "movimiento_uniformemente_acelerado_y_graficas",
     "titulo": "Movimiento uniformemente acelerado y gráficas",
-    "youtube": "",
-    "disponible": false
+    "youtube": "https://youtu.be/BLkBHG6bq-Q",
+    "disponible": true
   },
   {
     "id": "FIS007",
